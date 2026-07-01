@@ -49,3 +49,5 @@ Push to a **public** GitHub repo and submit the link, plus a short **write-up**
 - When would you use a mapped type vs a utility type like `Pick`?
 - What is the difference between `unknown` and `any`, and why is a type guard safer than a cast?
 - How does the `never` exhaustiveness check in the reducer protect you?
+  Loom Video link:
+// https://www.loom.com/share/18044b42cc6341d09d3502eaf901cdc3
